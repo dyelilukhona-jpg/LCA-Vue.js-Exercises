@@ -1,5 +1,33 @@
-# Vue 3 + Vite
+# ModernTech Solutions - HR Management System
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+## Project Overview
+A responsive single-page HR Management System built with Vue 3 and Vite for ModernTech Solutions. The system centralises employee data management, payroll processing, time off requests, and attendance tracking in one user-friendly interface.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Key Features
+- Employee directory with search and detailed profiles
+- Department overview and organisational structure
+- Payroll management with digital payslip generation
+- Time off request submission and approval system
+- Attendance tracking and management
+
+## Technologies Used
+- Vue 3 (Composition API)
+- Vite
+- JavaScript
+- CSS3 with Google Fonts
+
+## Setup Instructions
+1. Clone the repository:
+   git clone https://github.com/dyelilukhona-jpg/LCA-Vue.js-Exercises.git
+
+2. Navigate into the project folder:
+   cd moderntech-hr-system
+
+3. Install dependencies:
+   npm install
+
+4. Run the development server:
+   npm run dev
+
+5. Open your browser and go to:
+   http://localhost:5175/
